@@ -1,0 +1,156 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f4f4f5;
+    color: #18181b;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #09090b;
+    padding: 16px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+.logo span { color: #f97316; }
+.links a {
+    color: #e4e4e7;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 600;
+}
+.links a:hover { color: #f97316; }
+
+main {
+    flex: 1;
+    padding: 40px 20px;
+    background: linear-gradient(160deg, #fff7ed 0%, #f4f4f5 60%);
+}
+
+/* White form card */
+.card {
+    max-width: 680px;
+    margin: auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border-top: 6px solid #f97316;
+}
+.card.small { max-width: 420px; }
+h1 { font-size: 28px; margin-bottom: 4px; }
+.sub { color: #71717a; margin-bottom: 22px; }
+
+/* Form fields */
+.row { display: flex; gap: 16px; }
+.row label { flex: 1; }
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #3f3f46;
+    margin-bottom: 14px;
+}
+input[type="text"], input[type="email"], input[type="tel"],
+input[type="password"], select, textarea {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px 12px;
+    border: 1.5px solid #d4d4d8;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    background-color: #fafafa;
+}
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #f97316;
+    background-color: white;
+}
+label.inline { font-weight: 400; margin-bottom: 10px; }
+.label { font-size: 14px; font-weight: 600; color: #3f3f46; margin-bottom: 8px; }
+
+/* Style chips (checkboxes) */
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.chip {
+    border: 1.5px solid #d4d4d8;
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-weight: 500;
+    cursor: pointer;
+    margin: 0;
+}
+.chip.on { background-color: #f97316; border-color: #f97316; color: white; }
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    width: 100%;
+    background-color: #09090b;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 10px;
+}
+.btn:hover { background-color: #f97316; }
+
+.switch { text-align: center; margin-top: 15px; font-size: 14px; }
+.switch a { color: #f97316; font-weight: 600; }
+
+/* Error box */
+.errors {
+    background-color: #fef2f2;
+    border-left: 4px solid #dc2626;
+    color: #b91c1c;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+/* Success page and account page */
+.success { text-align: center; }
+.tick {
+    width: 70px; height: 70px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background-color: #16a34a;
+    color: white;
+    font-size: 38px;
+    line-height: 70px;
+}
+.details { width: 100%; border-collapse: collapse; text-align: left; margin-bottom: 10px; }
+.details td { padding: 10px 12px; border-bottom: 1px solid #e4e4e7; }
+.details td:first-child { font-weight: 600; color: #71717a; width: 40%; }
+
+footer {
+    background-color: #09090b;
+    color: #a1a1aa;
+    text-align: center;
+    padding: 14px;
+    font-size: 13px;
+}
+
+/* Stack fields on phones */
+@media (max-width: 600px) {
+    .row { flex-direction: column; gap: 0; }
+    nav { padding: 16px 20px; }
+}
